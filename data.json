@@ -1,0 +1,171 @@
+{
+  "store": {
+    "name": "MARKIFY",
+    "tagline": "Digital goods. Simple shopping.",
+    "announcement": "Welcome to MARKIFY — explore our digital store.",
+    "currency": "BDT",
+    "symbol": "৳",
+    "supportText": "Need help? Contact our support team.",
+    "supportLink": "mailto:support@markify.store",
+    "footerText": "© 2026 MARKIFY. All rights reserved.",
+    "logo": "assets/markify-logo.png",
+    "heroTitle": "Everything digital, all in one place.",
+    "heroSubtitle": "Explore subscriptions, gaming, top-ups and digital essentials at MARKIFY.",
+    "primaryColor": "#174f40",
+    "accentColor": "#d8eee5"
+  },
+  "categories": [
+    {
+      "id": "streaming",
+      "name": "Streaming",
+      "description": "Shared and private subscriptions"
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "description": "Games, memberships and in-game services"
+    },
+    {
+      "id": "topup",
+      "name": "Top-Up",
+      "description": "Digital credits and top-ups"
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "description": "Discord plans and digital perks"
+    },
+    {
+      "id": "giftcards",
+      "name": "Gift Cards",
+      "description": "Digital gift cards"
+    },
+    {
+      "id": "tools",
+      "name": "Bots & Tools",
+      "description": "Useful digital tools"
+    }
+  ],
+  "products": [
+    {
+      "id": "p101",
+      "name": "Netflix Shared 1 Month",
+      "brand": "Netflix",
+      "category": "streaming",
+      "price": 80,
+      "oldPrice": 100,
+      "duration": "1 month",
+      "delivery": "1–24 Hours",
+      "stock": true,
+      "featured": true,
+      "description": "A demo listing for a shared Netflix subscription. Replace the details before accepting real orders.",
+      "image": "",
+      "badge": "Popular"
+    },
+    {
+      "id": "p102",
+      "name": "Netflix Private Profile 1 Month",
+      "brand": "Netflix",
+      "category": "streaming",
+      "price": 300,
+      "oldPrice": 350,
+      "duration": "1 month",
+      "delivery": "1–24 Hours",
+      "stock": true,
+      "featured": true,
+      "description": "A demo listing for a private profile subscription.",
+      "image": "",
+      "badge": "Private"
+    },
+    {
+      "id": "p103",
+      "name": "Crunchyroll Mega Fan Shared 1 Month",
+      "brand": "Crunchyroll",
+      "category": "streaming",
+      "price": 50,
+      "oldPrice": 70,
+      "duration": "1 month",
+      "delivery": "1–5 Hours",
+      "stock": true,
+      "featured": false,
+      "description": "A demo listing for a shared Crunchyroll plan.",
+      "image": "",
+      "badge": ""
+    },
+    {
+      "id": "p104",
+      "name": "Crunchyroll Mega Fan Shared 6 Month",
+      "brand": "Crunchyroll",
+      "category": "streaming",
+      "price": 100,
+      "oldPrice": 150,
+      "duration": "6 months",
+      "delivery": "1–5 Hours",
+      "stock": true,
+      "featured": false,
+      "description": "A demo listing for a longer shared plan.",
+      "image": "",
+      "badge": "Value"
+    },
+    {
+      "id": "p105",
+      "name": "Spotify Premium 1 Month",
+      "brand": "Spotify",
+      "category": "streaming",
+      "price": 120,
+      "oldPrice": 150,
+      "duration": "1 month",
+      "delivery": "1–12 Hours",
+      "stock": true,
+      "featured": false,
+      "description": "Demo product. Update price, availability and terms in Admin.",
+      "image": "",
+      "badge": ""
+    },
+    {
+      "id": "p106",
+      "name": "Discord Nitro Basic 1 Month",
+      "brand": "Discord",
+      "category": "discord",
+      "price": 250,
+      "oldPrice": 300,
+      "duration": "1 month",
+      "delivery": "1–12 Hours",
+      "stock": true,
+      "featured": false,
+      "description": "Demo Discord digital product. Replace this listing with your actual offer.",
+      "image": "",
+      "badge": ""
+    },
+    {
+      "id": "p107",
+      "name": "Steam Wallet Gift Card",
+      "brand": "Steam",
+      "category": "giftcards",
+      "price": 500,
+      "oldPrice": 550,
+      "duration": "Digital code",
+      "delivery": "1–24 Hours",
+      "stock": true,
+      "featured": false,
+      "description": "Demo gift card listing. Choose the correct region and denomination before selling.",
+      "image": "",
+      "badge": ""
+    },
+    {
+      "id": "p108",
+      "name": "Game Top-Up Credit",
+      "brand": "Gaming",
+      "category": "topup",
+      "price": 150,
+      "oldPrice": 0,
+      "duration": "Instant top-up",
+      "delivery": "1–6 Hours",
+      "stock": true,
+      "featured": false,
+      "description": "Generic demo top-up product. Edit the description to specify supported game and region.",
+      "image": "",
+      "badge": ""
+    }
+  ]
+}
